@@ -1,5 +1,7 @@
 # Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
-
+## Date:05-10-2026
+## Name:Jagadeep K
+## Register No:26015584
 ## AIM
 
 To model/draw the 2D mechanical component according to the specified
